@@ -18,10 +18,10 @@ pytest test_mayor.py -v
 ```
 
 ## Casos de prueba
-- ✅ Números distintos
-- ✅ Números iguales
-- ✅ Números negativos
-- ✅ Mezcla de negativos y positivos
+- Números distintos
+- Números iguales
+- Números negativos
+- Mezcla de negativos y positivos
 
 ## Autor
 Denis
